@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">ElectroMart</div>
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="shop.html#categories">Shop</a>
+  <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+  <a href="#contact">Contact</a>
+</nav>
+  <button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<section class="product-detail">
+  <div class="gallery">
+    <img id="mainImage" class="main-img">
+    <div class="thumbnails" id="thumbnails"></div>
+  </div>
+
+  <div class="details">
+    <h1 id="productName"></h1>
+    <p id="productDesc"></p>
+
+    <h3>Select Variant</h3>
+    <div id="variants" class="variants"></div>
+
+    <h2 id="price"></h2>
+    <button class="btn" id="addToCartBtn">Add to Cart</button>
+
+    <h3>Specifications</h3>
+    <ul id="specs"></ul>
+  </div>
+</section>
+
+<footer>© 2026 ElectroMart</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ElectroMart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">ElectroMart</div>
+  <nav>
+  <a href="index.html">Home</a>
+  <a href="shop.html#categories">Shop</a>
+  <a href="cart.html">Cart (<span id="cartCount">0</span>)</a>
+  <a href="#contact">Contact</a>
+</nav>
+  <button id="themeToggle" class="theme-btn">🌙</button>
+</header>
+
+<!-- TOP CATEGORIES BAR -->
+<section class="top-categories">
+  <div class="top-cat-container">
+
+    <a href="shop.html#categories" class="top-cat">
+      <img src="images/iphone/1.png">
+      <span>Mobiles</span>
+    </a>
+
+    <a href="shop.html#categories" class="top-cat">
+      <img src="images/macbook/1.png">
+      <span>Laptops</span>
+    </a>
+
+    <a href="shop.html#categories" class="top-cat">
+      <img src="images/slider/3.png">
+      <span>Smart Watches</span>
+    </a>
+
+    <a href="shop.html#categories" class="top-cat">
+      <img src="images/s24/1.jpg">
+      <span>Electronics</span>
+    </a>
+
+    <a href="shop.html#categories" class="top-cat">
+      <img src="images/slider/4.png">
+      <span>Accessories</span>
+    </a>
+
+  </div>
+</section>
+
+<!-- HOME SLIDER -->
+<section class="home-slider">
+  <div class="slider">
+
+    <div class="slide active">
+      <img src="images/slider/1.png">
+      <div class="slide-content">
+        <h2>Latest Smartphones</h2>
+        <a href="shop.html#categories" class="btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/slider/2.png">
+      <div class="slide-content">
+        <h2>Premium Laptops</h2>
+        <a href="shop.html#categories" class="btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/slider/3.png">
+      <div class="slide-content">
+        <h2>Smart Watches</h2>
+        <a href="shop.html#categories" class="btn">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/slider/4.png">
+      <div class="slide-content">
+        <h2>Accessories & More</h2>
+        <a href="shop.html#categories" class="btn">Shop Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BEST SELLERS -->
+<section class="best-sellers">
+  <h2>🔥 Best Sellers</h2>
+  <p class="section-subtitle">Most loved products by our customers</p>
+
+  <div class="product-grid">
+
+    <!-- iPhone -->
+    <div class="card best-card">
+      <span class="badge">🔥 Best Seller</span>
+      <a href="product.html?id=iphone15">
+        <img src="images/iphone/2.jpg">
+        <h3>iPhone 15 Pro</h3>
+      </a>
+      <p class="price">From ₹1,34,900</p>
+    </div>
+
+    <!-- Samsung -->
+    <div class="card best-card">
+      <span class="badge">🔥 Best Seller</span>
+      <a href="product.html?id=s24">
+        <img src="images/s24/1.jpg">
+        <h3>Samsung S24 Ultra</h3>
+      </a>
+      <p class="price">From ₹1,29,999</p>
+    </div>
+
+    <!-- MacBook -->
+    <div class="card best-card">
+      <span class="badge">🔥 Best Seller</span>
+      <a href="product.html?id=macbook">
+        <img src="images/macbook/1.png">
+        <h3>MacBook Pro M3</h3>
+      </a>
+      <p class="price">From ₹1,99,900</p>
+    </div>
+
+  </div>
+</section>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p class="section-subtitle">We love to hear from you</p>
+
+  <div class="contact-box">
+    <div class="contact-info">
+      <p>📞 <strong>Phone:</strong> +91 9426417073</p>
+      <p>📧 <strong>Email:</strong> kathanc20@gmail.com</p>
+      <p>📍 <strong>Address:</strong> India</p>
+    </div>
+
+    <form class="contact-form"
+      action="mailto:kathanc20@gmail.com"
+      method="post"
+      enctype="text/plain">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+<footer>© 2026 ElectroMart</footer>
+<script src="script.js"></script>
+</body>
+</html>
